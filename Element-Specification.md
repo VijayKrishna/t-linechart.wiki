@@ -20,4 +20,4 @@ This is an element used to display a line chart. A maximum of 5 lines are allowe
 
 ### Rationale for not doing an Area or Stacked-Area or Stacked Chart
 
-http://vizwiz.blogspot.com/2012/10/stacked-area-chart-vs-line-chart-great.html
+[Stacked Area Chart vs. Line Chart](http://vizwiz.blogspot.com/2012/10/stacked-area-chart-vs-line-chart-great.html)
