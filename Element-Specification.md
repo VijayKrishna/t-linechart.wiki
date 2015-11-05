@@ -18,3 +18,6 @@ This is an element used to display a line chart. A maximum of 5 lines are allowe
 2. Label Formats for numbered-labels along X and Y axes using something like [NumberFormatter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat) or [Numeral.js](http://numeraljs.com)  
 3. Label text wrapping and/or label text truncating for textual labels.  
 
+### Rationale for not doing an Area or Stacked-Area or Stacked Chart
+
+http://vizwiz.blogspot.com/2012/10/stacked-area-chart-vs-line-chart-great.html
