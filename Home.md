@@ -8,3 +8,4 @@ Table of Contents
 -----------------
 
 * [Usage and Testing](https://github.com/VijayKrishna/t-linechart/wiki/Usage-and-Testing)
+* [Element API](http://vijaykrishna.github.io/t-linechart/components/t-linechart/)
