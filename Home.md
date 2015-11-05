@@ -1,7 +1,8 @@
 # t-linechart
 
 Welcome to the t-linechart wiki!
-An element providing a starting point for your own reusable Polymer elements.
+
+`<t-linechart/>` is a d3-enabled, reusable Polymer-element for a line-chart.
 
 Table of Contents
 -----------------
