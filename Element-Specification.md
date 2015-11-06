@@ -27,7 +27,7 @@ This is an element used to display a line chart. A maximum of 5 lines are allowe
   
 **3. Axis Scales (log, linear, date, categories)**  
 
-**4. Interactive**  
+**4. Interactive (cursor, tooltip)**  
 
 ### Interactive Properties
 ???
