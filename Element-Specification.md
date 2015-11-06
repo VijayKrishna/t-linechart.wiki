@@ -1,4 +1,4 @@
-This is an element used to display a line chart. A maximum of 5 lines are allowed (up for debate?). The tabular dataset used for a line chart needs one column for x values and a minimum of one column for y values.
+This is an element used to display a line chart. A maximum of 5 lines are allowed (up for debate?). The tabular dataset used for a line chart needs one column for x values and a minimum of one column for y values. No width needs to be specified for the chart; it just takes the width of the container.
 
 ### Properties Exposed
 **1. Value-Line colors**  
