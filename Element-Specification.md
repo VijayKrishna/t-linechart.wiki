@@ -1,14 +1,29 @@
 This is an element used to display a line chart. A maximum of 5 lines are allowed (up for debate?). The tabular dataset used for a line chart needs one column for x values and a minimum of one column for y values.
 
 ### Properties Exposed
-1. Value-Line colors  
-2. Smoothed Curve  
-3. Data Arrays  
-4. Axis Labels  
-5. Height  
-6. Grid Lines(?)  
-7. Axis Scales (log, linear, date, categories)  
-8. Interactive  
+**1. Value-Line colors**  
+
+**2. Smoothed Curve**  
+* Smooths the curve both in case of the single or multiple lines present.
+* Shown as a checkbox in the property panel.
+* Default Value: Unchecked.
+
+**3. Data Arrays**  
+**4. Axis Labels**  
+
+**5. Height**  
+* Used to define the height of the chart. 
+* Shown as an input field in the property panel. 
+* Possible Range of Values(in pixels): 300 to 900.
+* Default Value(in pixels): 400.
+
+**6. Grid Lines**
+* Shows horizontal and vertical gridlines in the background.
+* Shown as a checkbox in the property panel.
+* Default Value: Unchecked. 
+  
+**7. Axis Scales (log, linear, date, categories)**  
+**8. Interactive**  
 
 ### Interactive Properties
 ???
