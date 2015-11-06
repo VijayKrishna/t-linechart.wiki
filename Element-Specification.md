@@ -5,9 +5,17 @@ This is an element used to display a line chart. A maximum of 5 lines are allowe
 
 **2. Data Arrays**  
 
-**3. Axis Labels**  
+**3. X Axis Label**  
+* Used to annotate and display the quantity being measured on the x axis.
+* Shown as an input field in the property panel.
+* Default Value: x-axis.
 
-**4. Height**  
+**4. Y Axis Label**  
+* Used to annotate and display the quantity being measured on the y axis.
+* Shown as an input field in the property panel.
+* Default Value: y-axis.
+
+**5. Height**  
 * Used to define the height of the chart. 
 * Shown as an input field in the property panel. 
 * Possible Range of Values(in pixels): 300 to 900.
