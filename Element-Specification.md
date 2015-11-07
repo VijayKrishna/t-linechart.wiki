@@ -1,7 +1,10 @@
 This is an element used to display a line chart. A maximum of 5 lines are allowed (up for debate?). The tabular dataset used for a line chart needs one column for x values and a minimum of one column for y values. No width needs to be specified for the chart; it just takes the width of the container.
 
 ### Data Needed
-**1. Value-Line colors**  
+**1. Line Colors**  
+* Used to specify the color of the lines representing the data. Only the color value can be changed, not the opacity or any other visual property.
+* Shown as a list in the property panel. The list takes string values, so the user can write 'yellow' or '#ffca05', both will work.
+* Default Values: '#07c5f2', '#', '#', '#', '#'.
 
 **2. Data Arrays**  
 
