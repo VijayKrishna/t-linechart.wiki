@@ -6,7 +6,12 @@ This is an element used to display a line chart. A maximum of 5 lines are allowe
 * Shown as a list in the property panel. The list takes string values, so the user can write 'yellow' or '#ffca05', both will work.
 * Default Values: '#07c5f2', '#', '#', '#', '#'.
 
-**2. Data Arrays**  
+**2. Data Arrays**
+* These are the actual input to the chart for plotting. There is an array per line to plot.
+* Shown as a pill button in the property panel, the user can choose from one of four possible data sources - Google Sheet, Excel Sheet, Custom Data, or API. (Details of how an array will be passed from any of these sources to the chart are not discussed here & will be developed later.) 
+* Possible range of values & number of records: The data array for a line can contain positive or negative integers or decimals. The maximum absolute value supported is (?) and the maximum number of records supported is (?).
+* Default value: Two lines with sample data sets will be present by default. 
+* Note: The line chart component will not judge the quality of incoming data & will display it as is. Large differences in data amplitude or other similar conditions might yield charts that are visually not nice. Missing values will simply not be displayed. In cases of corrupt data, the chart will not be displayed & the user will be notified of the error.  
 
 **3. X Axis Label**  
 * Used to annotate and display the quantity being measured on the x axis.
@@ -54,9 +59,10 @@ This is an element used to display a line chart. A maximum of 5 lines are allowe
 * Default Value: 'Linear'.  
 
 **6. Interactive (cursor, tooltip)**  
+* TBD.
 
 ### Interactive Properties
-???
+(Does this need a separate section?)
 
 ###Other Attributes
 1. Number of Ticks on either axes.  
