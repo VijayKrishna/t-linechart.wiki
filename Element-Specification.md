@@ -31,14 +31,29 @@ This is an element used to display a line chart. A maximum of 5 lines are allowe
 * Shown as a checkbox in the property panel.
 * Default Value: Unchecked.
 
-**2. Grid Lines**
-* Shows horizontal and vertical gridlines in the background.
+**2. Horizontal Grid Lines**
+* Shows horizontal gridlines in the background.
+* Shown as a checkbox in the property panel.
+* Default Value: Unchecked.
+
+**3. Vertical Grid Lines**
+* Shows vertical gridlines in the background.
 * Shown as a checkbox in the property panel.
 * Default Value: Unchecked. 
   
-**3. Axis Scales (log, linear, date, categories)**  
+**4. X Axis Scale**
+* Used to select the scale for visualising data along the x axis. 
+* Shown as a Pill Button in the property panel.
+* Possible Values: 'Linear', 'Log', 'Date', 'Categorical'.
+* Default Value: 'Linear'.
 
-**4. Interactive (cursor, tooltip)**  
+**5. Y Axis Scale**
+* Used to select the scale for visualising data along the y axis. 
+* Shown as a Pill Button in the property panel.
+* Possible Values: 'Linear', 'Log'.
+* Default Value: 'Linear'.  
+
+**6. Interactive (cursor, tooltip)**  
 
 ### Interactive Properties
 ???
